@@ -51,6 +51,20 @@ nav{display:block;text-align:center}
 .specialist-card .practice{font-weight:600;margin:0 0 5px}
 .specialist-card address{margin:0 0 12px}
 .specialist-card .button{margin-top:auto}
+
+.specialist-card,.featured-specialist{padding:0;display:flex;flex-direction:column;align-items:stretch}
+.specialist-card .card-content,.featured-specialist .card-content{display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.specialist-card h5{font-size:1.22rem;line-height:1.25;color:#17332e}
+.profile-portrait{background:#eaf4f2;height:250px;display:grid;place-items:center;overflow:hidden}
+.profile-portrait img{width:100%;height:100%;max-height:100%;object-fit:contain;object-position:center}
+.profile-placeholder span{width:76px;height:76px;display:grid;place-items:center;border-radius:50%;background:#d6e8e3;color:#24564d;font-size:1.6rem;font-weight:700}
+.profile-details{display:grid;gap:8px;width:100%;margin:10px 0 18px;font-size:.92rem;line-height:1.4}
+.profile-details dt{font-weight:700}
+.profile-details dd{margin:2px 0 0;overflow-wrap:anywhere}
+.specialist-card .button,.featured-specialist .button{margin-top:auto}
+.featured-specialist .profile-portrait{height:300px}
+@media(max-width:600px){.profile-portrait{height:220px}.featured-specialist .profile-portrait{height:250px}}
+.atlas-portrait{width:min(100%,200px);height:100%;overflow:hidden}
 </style>
 </head>
 
@@ -78,24 +92,26 @@ nav{display:block;text-align:center}
 
 <div class="cards">
 
-<div class="card">
-<img src="dr-manisha-jain.jpg" alt="Dr. Manisha Jain">
+<div class="card featured-specialist">
+<div class="profile-portrait"><img src="dr-manisha-jain.jpg" alt="Dr. Manisha Jain" loading="lazy" decoding="async"></div>
 <div class="card-content">
 <h2>Dr. Manisha Jain</h2>
 <p class="specialty">Fertility & IVF Specialist</p>
 <p>IVF treatment and fertility preservation.</p>
 <address>Nova IVF, SCO 193–195, Ground Floor, Sector 34A, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), Fellowship in Reproductive Medicine and Endocrinology</dd></div><div><dt>Experience</dt><dd>10+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.%20Manisha%20Jain&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Manisha Jain">Book Appointment</a>
 </div>
 </div>
 
-<div class="card">
-<img src="dr-anadeep-chandi.jpg" alt="Dr. Anadeep Chandi">
+<div class="card featured-specialist">
+<div class="profile-portrait"><img src="dr-anadeep-chandi.jpg" alt="Dr. Anadeep Chandi" loading="lazy" decoding="async"></div>
 <div class="card-content">
 <h2>Dr. Anadeep Chandi</h2>
 <p class="specialty">Reproductive Medicine & Fertility Specialist</p>
 <p>IVF, ICSI and male infertility solutions.</p>
 <address>Cloudnine Hospital, Sector 5, Mansa Devi Complex, Swastik Vihar, Panchkula, Haryana 134109</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), DNB, FRM, FICOG (FMAS)</dd></div><div><dt>Experience</dt><dd>9+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.%20Anadeep%20Chandi&amp;doctor_city=Panchkula" aria-label="Book appointment with Dr. Anadeep Chandi">Book Appointment</a>
 </div>
 </div>
@@ -117,64 +133,103 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-amritsar">Amritsar</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Aradhana Aggarwal" viewBox="0 0 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Aradhana Aggarwal</h5>
 <p class="practice">Apollo Fertility</p>
 <address>Naushera House, Urban Circle No. 109, Abadi Court Road, Amritsar, Punjab 143001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MS (Obstetrics &amp; Gynaecology), Fellowship in Fetal Medicine</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Aradhana+Aggarwal&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Aradhana Aggarwal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Gursimran Dhaliwal" viewBox="200 0 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Gursimran Dhaliwal</h5>
 <p class="practice">Simran IVF, Dhaliwal Hospital</p>
 <address>Fifth Floor, Dhaliwal Hospital, Amritsar, Punjab 143001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), FICS, FIFS</dd></div><div><dt>Experience</dt><dd>15 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Gursimran+Dhaliwal&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Gursimran Dhaliwal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Meenakshi" viewBox="400 0 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Meenakshi</h5>
 <p class="practice">Vardaan Medical Center</p>
 <address>40-A, Kennedy Avenue, Court Road, Amritsar, Punjab 143001</address>
 <a class="button" href="appointment.html?doctor=Dr.+Meenakshi&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Meenakshi">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Meenu Arora" viewBox="600 0 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Meenu Arora</h5>
 <p class="practice">Apollo Fertility</p>
 <address>Naushera House, Urban Circle No. 109, Abadi Court Road, Amritsar, Punjab 143001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>39 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Meenu+Arora&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Meenu Arora">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Naveen Panchal" viewBox="0 250 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Naveen Panchal</h5>
 <p class="practice">Vardaan Medical Center</p>
 <address>40-A, Kennedy Avenue, Court Road, Amritsar, Punjab 143001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>25 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Naveen+Panchal&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Naveen Panchal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>NK</span></div>
+<div class="card-content">
 <h5>Dr. Neera Kirpal</h5>
 <p class="practice">Apollo Fertility</p>
 <address>Naushera House, Urban Circle No. 109, Abadi Court Road, Amritsar, Punjab 143001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>42 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Neera+Kirpal&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Neera Kirpal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. S. S. Chawla" viewBox="200 250 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. S. S. Chawla</h5>
 <p class="practice">Satjot Fertility</p>
 <address>118-A, Ranjit Avenue, Main Ajnala Road, near District Courts, Amritsar, Punjab</address>
+<dl class="profile-details"><div><dt>Experience</dt><dd>30 years in reproductive medicine and ART</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+S.+S.+Chawla&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. S. S. Chawla">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Shilpa Gulati" viewBox="400 250 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Shilpa Gulati</h5>
 <p class="practice">Indira IVF</p>
 <address>Third Floor, SGK Tower, Mall Road, near Income Tax Office, Green Avenue, Amritsar, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), FNB (Reproductive Medicine)</dd></div><div><dt>Experience</dt><dd>10+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Shilpa+Gulati&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Shilpa Gulati">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Smriti Dhaliwal" viewBox="600 250 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Smriti Dhaliwal</h5>
 <p class="practice">Nova IVF Fertility</p>
 <address>Shop 311, Centre One Mall, Green Avenue, Amritsar, Punjab 143001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), Fellowship in Reproductive Medicine</dd></div><div><dt>Experience</dt><dd>19+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Smriti+Dhaliwal&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Smriti Dhaliwal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>SK</span></div>
+<div class="card-content">
 <h5>Dr. Sumeetpal Kaur</h5>
 <p class="practice">Apollo Fertility</p>
 <address>Naushera House, Urban Circle No. 109, Abadi Court Road, Amritsar, Punjab 143001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>12 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sumeetpal+Kaur&amp;doctor_city=Amritsar" aria-label="Book appointment with Dr. Sumeetpal Kaur">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -182,10 +237,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-barnala">Barnala</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Gursimran Dhaliwal" viewBox="200 0 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Gursimran Dhaliwal</h5>
 <p class="practice">Simran IVF, City Hospital</p>
 <address>Inside City Hospital, Alal Market, near Civil Hospital, Barnala, Punjab 148101</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), FICS, FIFS</dd></div><div><dt>Experience</dt><dd>15 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Gursimran+Dhaliwal&amp;doctor_city=Barnala" aria-label="Book appointment with Dr. Gursimran Dhaliwal">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -193,28 +252,44 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-bathinda">Bathinda</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Kiran Chhabra" viewBox="0 500 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Kiran Chhabra</h5>
 <p class="practice">Chhabra Hospital &amp; Test Tube Baby Centre</p>
 <address>80 Feet Road, Pukhraj Colony, near the stadium, Bathinda, Punjab 151001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>Practising IVF since 2000</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Kiran+Chhabra&amp;doctor_city=Bathinda" aria-label="Book appointment with Dr. Kiran Chhabra">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Neera Gupta" viewBox="200 500 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Neera Gupta</h5>
 <p class="practice">GEM Hospital &amp; IVF Centre</p>
 <address>40 Feet Road, Namdev Marg, Bathinda, Punjab 151001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>20+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Neera+Gupta&amp;doctor_city=Bathinda" aria-label="Book appointment with Dr. Neera Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Prashant Patil" viewBox="400 500 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Prashant Patil</h5>
 <p class="practice">Adesh Hospital, Reproductive Medicine &amp; Surgery</p>
 <address>NH-7, Barnala Road, Bathinda, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, DNB (Obstetrics &amp; Gynaecology), FNB (Reproductive Medicine)</dd></div><div><dt>Experience</dt><dd>10 years in infertility (hospital profile)</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Prashant+Patil&amp;doctor_city=Bathinda" aria-label="Book appointment with Dr. Prashant Patil">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>RJ</span></div>
+<div class="card-content">
 <h5>Dr. Rajni Jindal</h5>
 <p class="practice">Jindal Heart Institute &amp; Infertility Centre</p>
 <address>Power House Road, near Bus Stand, Bathinda, Punjab 151001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>17+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rajni+Jindal&amp;doctor_city=Bathinda" aria-label="Book appointment with Dr. Rajni Jindal">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -222,10 +297,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-doraha">Doraha</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>KK</span></div>
+<div class="card-content">
 <h5>Dr. Kuldeep Kaur Bhangoo</h5>
 <p class="practice">Bhangoo Fertility &amp; Test Tube Baby Centre</p>
 <address>Railway Road, opposite HDFC Bank, Doraha, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Kuldeep+Kaur+Bhangoo&amp;doctor_city=Doraha" aria-label="Book appointment with Dr. Kuldeep Kaur Bhangoo">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -233,124 +312,202 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-jalandhar">Jalandhar</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>AS</span></div>
+<div class="card-content">
 <h5>Dr. Amarjeet Singh</h5>
 <p class="practice">Amarjeet Fertility Centre</p>
 <address>21, Gujral Nagar, Jalandhar, Punjab 144001</address>
 <a class="button" href="appointment.html?doctor=Dr.+Amarjeet+Singh&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Amarjeet Singh">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Antarpuneet Singh" viewBox="600 500 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Antarpuneet Singh</h5>
 <p class="practice">SJS IVF, Sant Jaswant Singh Hospital</p>
 <address>77, Main Road, Dakoha, Jalandhar Cantt, Punjab 144023</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Antarpuneet+Singh&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Antarpuneet Singh">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Divya Mahindru" viewBox="0 750 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Divya Mahindru</h5>
 <p class="practice">Indira IVF</p>
 <address>76, Vijay Nagar, near Football Chowk, Jalandhar, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), Fellowship in Assisted Reproductive Technology</dd></div><div><dt>Experience</dt><dd>9+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Divya+Mahindru&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Divya Mahindru">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>GV</span></div>
+<div class="card-content">
 <h5>Dr. Gauravdeep Virk</h5>
 <p class="practice">Virk Fertility Services</p>
 <address>662, Guru Teg Bahadur Nagar, near Guru Ravidas Chowk, Jalandhar, Punjab 144003</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, Diploma in Assisted Reproductive Techniques</dd></div><div><dt>Experience</dt><dd>9+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Gauravdeep+Virk&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Gauravdeep Virk">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Geeta Digra" viewBox="200 750 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Geeta Digra</h5>
 <p class="practice">Janam Fertility Centre</p>
 <address>320, Lajpat Nagar, near Nakodar Chowk, Jalandhar, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS</dd></div><div><dt>Experience</dt><dd>16 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Geeta+Digra&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Geeta Digra">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Harneet Kaur Grover" viewBox="400 750 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Harneet Kaur Grover</h5>
 <p class="practice">MOM IVF Centre, New Ruby Hospital</p>
 <address>26–27, Link Road, Lajpat Nagar, Jalandhar, Punjab 144001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), FAMS</dd></div><div><dt>Experience</dt><dd>21 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Harneet+Kaur+Grover&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Harneet Kaur Grover">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>JR</span></div>
+<div class="card-content">
 <h5>Dr. Jasleen Randhawa</h5>
 <p class="practice">Apex Hospital</p>
 <address>520–521, New Jawahar Nagar, Jalandhar, Punjab 144001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>17 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Jasleen+Randhawa&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Jasleen Randhawa">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Jasmine Kaur" viewBox="600 750 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Jasmine Kaur</h5>
 <p class="practice">Nova IVF Fertility</p>
 <address>1A, JD Tower, Cool Road, Jawahar Nagar, Jalandhar, Punjab 144006</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>20 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Jasmine+Kaur&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Jasmine Kaur">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Mandeep Kaur" viewBox="0 0 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Mandeep Kaur</h5>
 <p class="practice">Star Fertility</p>
 <address>265, Lajpat Nagar, near Guru Nanak Mission Chowk, Jalandhar, Punjab 144001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), FNB (Reproductive Medicine)</dd></div><div><dt>Experience</dt><dd>23 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Mandeep+Kaur&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Mandeep Kaur">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Meenakshi" viewBox="400 0 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Meenakshi</h5>
 <p class="practice">Vardaan Medical Center</p>
 <address>713, Mota Singh Nagar, near Bus Stand, Jalandhar, Punjab</address>
 <a class="button" href="appointment.html?doctor=Dr.+Meenakshi&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Meenakshi">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Naveen Panchal" viewBox="0 250 200 250"><image href="ivf-doctor-photos/portraits-1.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Naveen Panchal</h5>
 <p class="practice">Vardaan Medical Center</p>
 <address>713, Mota Singh Nagar, near Bus Stand, Jalandhar, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>25 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Naveen+Panchal&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Naveen Panchal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>NC</span></div>
+<div class="card-content">
 <h5>Dr. Neeti Chhabra Gupta</h5>
 <p class="practice">Pawan Hospital</p>
 <address>18, Gujral Nagar, Jalandhar, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DNB (Obstetrics &amp; Gynaecology), IFS Clinical ART Fellowship</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Neeti+Chhabra+Gupta&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Neeti Chhabra Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Ranu Chhabra" viewBox="200 0 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Ranu Chhabra</h5>
 <p class="practice">Babies World IVF, Chhabra Hospital &amp; Maternity Home</p>
 <address>22, Gujral Nagar, near TV Station, Jalandhar, Punjab 144001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, FCGO</dd></div><div><dt>Experience</dt><dd>26 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Ranu+Chhabra&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Ranu Chhabra">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>RJ</span></div>
+<div class="card-content">
 <h5>Dr. Ritu J. Nanda</h5>
 <p class="practice">Dr. Ritu J. Nanda Gynae &amp; Fertility Centre</p>
 <address>10-A, Defence Colony, Cantt Road, Jalandhar, Punjab</address>
+<dl class="profile-details"><div><dt>Experience</dt><dd>25 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Ritu+J.+Nanda&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Ritu J. Nanda">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>SK</span></div>
+<div class="card-content">
 <h5>Dr. Sangeeta Kapoor</h5>
 <p class="practice">Shivam IVF Centre</p>
 <address>416, Adarsh Nagar, near Kapurthala Chowk, Jalandhar, Punjab 144008</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MD</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sangeeta+Kapoor&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Sangeeta Kapoor">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Sarabjeet Singh" viewBox="400 0 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Sarabjeet Singh</h5>
 <p class="practice">Sarab Healthcare</p>
 <address>7, Dashmesh Nagar, Garha Road, near Defence Colony, Choti Baradari, Jalandhar, Punjab 144001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, PhD, Fellowship in Advanced Reproductive Medicine</dd></div><div><dt>Experience</dt><dd>19+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sarabjeet+Singh&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Sarabjeet Singh">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Shweta Nanda" viewBox="600 0 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Shweta Nanda</h5>
 <p class="practice">Mannat Superspeciality Hospital</p>
 <address>16, Link Road, Lajpat Nagar, Jalandhar, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>11+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Shweta+Nanda&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Shweta Nanda">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Sonia Kamboj" viewBox="0 250 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Sonia Kamboj</h5>
 <p class="practice">Genesis Fertility &amp; Surgical Centre</p>
 <address>607-L, Mall Road, Model Town, Jalandhar, Punjab 144003</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD and DNB (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>31 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sonia+Kamboj&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Sonia Kamboj">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Surjeet Kaur" viewBox="200 250 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Surjeet Kaur</h5>
 <p class="practice">Parivaar IVF Centre</p>
 <address>70, Shaheed Udham Singh Nagar, Jalandhar, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Surjeet+Kaur&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Surjeet Kaur">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Sushma Chawla" viewBox="400 250 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Sushma Chawla</h5>
 <p class="practice">Chawla Nursing Home &amp; Maternity Hospital</p>
 <address>9, Lajpat Nagar, Link Road, Jalandhar, Punjab 144001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>35+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sushma+Chawla&amp;doctor_city=Jalandhar" aria-label="Book appointment with Dr. Sushma Chawla">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -358,10 +515,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-kharar">Kharar</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Asmita Mahla" viewBox="600 250 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Asmita Mahla</h5>
 <p class="practice">Aashakiran IVF</p>
 <address>SCO 33, Gillco Valley, Sector 127, Kharar, Mohali district, Punjab 140301</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, FNB (Reproductive Medicine)</dd></div><div><dt>Experience</dt><dd>20+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Asmita+Mahla&amp;doctor_city=Kharar" aria-label="Book appointment with Dr. Asmita Mahla">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -369,64 +530,103 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-ludhiana">Ludhiana</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>AS</span></div>
+<div class="card-content">
 <h5>Dr. Amit Sofat</h5>
 <p class="practice">Rama Sofat Hospital / Ruchi IVF</p>
 <address>435, College Road, Civil Lines, Ludhiana, Punjab 141001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, postgraduate training at PGIMER Chandigarh</dd></div><div><dt>Experience</dt><dd>24 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Amit+Sofat&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Amit Sofat">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Bakul Kapoor" viewBox="0 500 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Bakul Kapoor</h5>
 <p class="practice">Indira IVF</p>
 <address>Ferozepur Road, opposite Punjab Agricultural University Gate 1, Sarabha Nagar, Ludhiana, Punjab 141001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD, Fellowship in IVF and Infertility Management</dd></div><div><dt>Experience</dt><dd>23 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Bakul+Kapoor&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Bakul Kapoor">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Monika Narang" viewBox="200 500 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Monika Narang</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>Ferozepur Road, opposite MBD Mall, Mahavir Nagar, Ludhiana, Punjab 141012</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, Fellowship in Reproductive Medicine</dd></div><div><dt>Experience</dt><dd>15+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Monika+Narang&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Monika Narang">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Netra G. C. Khattri" viewBox="400 500 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Netra G. C. Khattri</h5>
 <p class="practice">Indira IVF</p>
 <address>Ferozepur Road, opposite Punjab Agricultural University Gate 1, Sarabha Nagar, Ludhiana, Punjab 141001</address>
 <a class="button" href="appointment.html?doctor=Dr.+Netra+G.+C.+Khattri&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Netra G. C. Khattri">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Rajni Bansal" viewBox="600 500 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Rajni Bansal</h5>
 <p class="practice">Nova IVF Fertility</p>
 <address>First Floor, 311-R, Model Town, Ludhiana, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS, DNB, Fellowship in Reproductive Medicine and Endocrinology</dd></div><div><dt>Experience</dt><dd>9+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rajni+Bansal&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Rajni Bansal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>RS</span></div>
+<div class="card-content">
 <h5>Dr. Rama Sofat</h5>
 <p class="practice">Rama Sofat Hospital / Ruchi IVF</p>
 <address>435, College Road, Civil Lines, Ludhiana, Punjab 141001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (PGIMER)</dd></div><div><dt>Experience</dt><dd>55+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rama+Sofat&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Rama Sofat">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Shivani Bhutani" viewBox="0 750 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Shivani Bhutani</h5>
 <p class="practice">Eva Hospital</p>
 <address>40, Pakhowal Road, New Lajpat Nagar, Model Gram, Ludhiana, Punjab 141001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>19 years overall</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Shivani+Bhutani&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Shivani Bhutani">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Suman Puri" viewBox="200 750 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Suman Puri</h5>
 <p class="practice">Dayanand Medical College &amp; Hospital</p>
 <address>Tagore Nagar, Civil Lines, Ludhiana, Punjab 141001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>31+ years of clinical practice</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Suman+Puri&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Suman Puri">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Sumita Sofat" viewBox="400 750 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Sumita Sofat</h5>
 <p class="practice">Sumita Sofat Hospital</p>
 <address>9, Government College Road, near Rose Garden, Civil Lines, Ludhiana, Punjab 141001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD</dd></div><div><dt>Experience</dt><dd>20+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sumita+Sofat&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Sumita Sofat">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>VK</span></div>
+<div class="card-content">
 <h5>Dr. Vijaydeep Kaur Rana</h5>
 <p class="practice">Rana Hospital</p>
 <address>688-F, Shaheed Bhagat Singh Nagar, Pakhowal Road, Ludhiana, Punjab 141013</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>21 years overall</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Vijaydeep+Kaur+Rana&amp;doctor_city=Ludhiana" aria-label="Book appointment with Dr. Vijaydeep Kaur Rana">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -434,16 +634,24 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-moga">Moga</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Monika Garg" viewBox="600 750 200 250"><image href="ivf-doctor-photos/portraits-2.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Monika Garg</h5>
 <p class="practice">Ansh IVF</p>
 <address>Railway Road, Moga, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, PGDRM</dd></div><div><dt>Experience</dt><dd>18 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Monika+Garg&amp;doctor_city=Moga" aria-label="Book appointment with Dr. Monika Garg">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>NT</span></div>
+<div class="card-content">
 <h5>Dr. Neelu Thapar Koura</h5>
 <p class="practice">Gomti Thapar Hospital</p>
 <address>G.T. Road, opposite New Grain Market, Guru Ram Dass Nagar, Moga, Punjab 142001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>22 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Neelu+Thapar+Koura&amp;doctor_city=Moga" aria-label="Book appointment with Dr. Neelu Thapar Koura">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -451,40 +659,64 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-mohali">Mohali</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Hrishikesh Pai" viewBox="0 0 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Hrishikesh Pai</h5>
 <p class="practice">Fortis Bloom IVF Centre</p>
 <address>Sector 62, Phase VIII, Mohali, Punjab 160062</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>43 years overall</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Hrishikesh+Pai&amp;doctor_city=Mohali" aria-label="Book appointment with Dr. Hrishikesh Pai">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>LS</span></div>
+<div class="card-content">
 <h5>Dr. Lavleen Sodhi</h5>
 <p class="practice">Dr. Sodhi’s Health Care &amp; IVF Centre</p>
 <address>1524, Sector 69, Mohali, Punjab 160062</address>
+<dl class="profile-details"><div><dt>Experience</dt><dd>35+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Lavleen+Sodhi&amp;doctor_city=Mohali" aria-label="Book appointment with Dr. Lavleen Sodhi">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Nidhi Sharma" viewBox="200 0 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Nidhi Sharma</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>B-36, Gurudwara Sahib Road, Industrial Area Phase 3, Sector 58, Mohali, Punjab 160055</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>19 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Nidhi+Sharma&amp;doctor_city=Mohali" aria-label="Book appointment with Dr. Nidhi Sharma">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Pooja Mehta" viewBox="400 0 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Pooja Mehta</h5>
 <p class="practice">Fortis Bloom IVF Centre</p>
 <address>Sector 62, Phase VIII, Mohali, Punjab 160062</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>29 years overall</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Pooja+Mehta&amp;doctor_city=Mohali" aria-label="Book appointment with Dr. Pooja Mehta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Preeti Jindal" viewBox="600 0 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Preeti Jindal</h5>
 <p class="practice">The Touch Clinic (RJ Care Centre)</p>
 <address>A5–A8, ground floor, Bestech Business Tower, Sector 66, Mohali, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>20+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Preeti+Jindal&amp;doctor_city=Mohali" aria-label="Book appointment with Dr. Preeti Jindal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Rakhi Goyal" viewBox="0 250 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Rakhi Goyal</h5>
 <p class="practice">Motherhood Fertility &amp; IVF</p>
 <address>Cosmo MSH Building, Sector 62, Mohali, Punjab 160062</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), FNB (Reproductive Medicine), FICOG</dd></div><div><dt>Experience</dt><dd>23+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rakhi+Goyal&amp;doctor_city=Mohali" aria-label="Book appointment with Dr. Rakhi Goyal">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -492,10 +724,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-pathankot">Pathankot</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>PS</span></div>
+<div class="card-content">
 <h5>Dr. Pragati Sharma</h5>
 <p class="practice">Navchetan Hospital / Pragati IVF Centre</p>
 <address>Saili Road, behind LIC Building, near Truck Union, Pathankot, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>17+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Pragati+Sharma&amp;doctor_city=Pathankot" aria-label="Book appointment with Dr. Pragati Sharma">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -503,34 +739,53 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-patiala">Patiala</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>MA</span></div>
+<div class="card-content">
 <h5>Dr. Madhvi Arora Sethi</h5>
 <p class="practice">SRI IVF</p>
 <address>Second floor, Sehat Medicare, 49, Yadavindra Colony, Patiala, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>15 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Madhvi+Arora+Sethi&amp;doctor_city=Patiala" aria-label="Book appointment with Dr. Madhvi Arora Sethi">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Monica Varma" viewBox="200 250 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Monica Varma</h5>
 <p class="practice">Sadbhavna IVF Plus</p>
 <address>Opposite State College of Education, Charan Bagh, Patiala, Punjab 147001</address>
+<dl class="profile-details"><div><dt>Experience</dt><dd>20+ years in infertility</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Monica+Varma&amp;doctor_city=Patiala" aria-label="Book appointment with Dr. Monica Varma">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>PG</span></div>
+<div class="card-content">
 <h5>Dr. Pooja Gupta</h5>
 <p class="practice">Medlink IVF</p>
 <address>Main Road, Gurbax Colony, Patiala, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, DNB, BNB</dd></div><div><dt>Experience</dt><dd>20 years of clinical practice</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Pooja+Gupta&amp;doctor_city=Patiala" aria-label="Book appointment with Dr. Pooja Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Preeti Jindal (Goyal)" viewBox="400 250 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Preeti Jindal (Goyal)</h5>
 <p class="practice">Mannat IVF Centre, Amar Hospital</p>
 <address>Amar Hospital, 8, Income Tax Office Road, Bank Colony, Patiala, Punjab</address>
 <a class="button" href="appointment.html?doctor=Dr.+Preeti+Jindal+%28Goyal%29&amp;doctor_city=Patiala" aria-label="Book appointment with Dr. Preeti Jindal (Goyal)">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Rajni Gupta" viewBox="600 250 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Rajni Gupta</h5>
 <p class="practice">Nitin Hospital &amp; IVF Centre</p>
 <address>SCO 45–47, New Leela Bhawan Market, Patiala, Punjab</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>Postgraduate training at Manipal Academy of Higher Education</dd></div><div><dt>Experience</dt><dd>16+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rajni+Gupta&amp;doctor_city=Patiala" aria-label="Book appointment with Dr. Rajni Gupta">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -538,10 +793,13 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-punjab-samana">Samana</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>AA</span></div>
+<div class="card-content">
 <h5>Dr. Amita Arora</h5>
 <p class="practice">Arora IVF &amp; Test Tube Baby Centre</p>
 <address>Tehsil Road, Samana, Patiala district, Punjab 147101</address>
 <a class="button" href="appointment.html?doctor=Dr.+Amita+Arora&amp;doctor_city=Samana" aria-label="Book appointment with Dr. Amita Arora">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -552,10 +810,13 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-ambala">Ambala</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>D</span></div>
+<div class="card-content">
 <h5>Dr. Deeksha</h5>
 <p class="practice">Indira IVF</p>
 <address>Second Floor, SCO 9–11, HUDA Market, opposite Bal Bhawan, Sector 7, Ambala, Haryana 134003</address>
 <a class="button" href="appointment.html?doctor=Dr.+Deeksha&amp;doctor_city=Ambala" aria-label="Book appointment with Dr. Deeksha">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -563,10 +824,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-bahadurgarh">Bahadurgarh</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Megha Agarwal" viewBox="0 500 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Megha Agarwal</h5>
 <p class="practice">Megha IVF / Delhi Hospital &amp; Nursing Home</p>
 <address>Delhi–Rohtak Road, near Metro Pillar 812, Bahadurgarh, Haryana 124507</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS, MRCOG</dd></div><div><dt>Experience</dt><dd>14+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Megha+Agarwal&amp;doctor_city=Bahadurgarh" aria-label="Book appointment with Dr. Megha Agarwal">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -574,28 +839,43 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-faridabad">Faridabad</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Amrita Das" viewBox="200 500 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Amrita Das</h5>
 <p class="practice">Indira IVF, Sector 17</p>
 <address>Second Floor, NHS06, Sector 17, Faridabad, Haryana 121002</address>
 <a class="button" href="appointment.html?doctor=Dr.+Amrita+Das&amp;doctor_city=Faridabad" aria-label="Book appointment with Dr. Amrita Das">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Aradhana Kalra Dawar" viewBox="400 500 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Aradhana Kalra Dawar</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>1B, 213/214, NH-1, Block B, New Industrial Township, Faridabad, Haryana 121001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>18+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Aradhana+Kalra+Dawar&amp;doctor_city=Faridabad" aria-label="Book appointment with Dr. Aradhana Kalra Dawar">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Jyoti Gupta" viewBox="600 500 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Jyoti Gupta</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>1B, 213/214, NH-1, Block B, New Industrial Township, Faridabad, Haryana 121001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>40 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Jyoti+Gupta&amp;doctor_city=Faridabad" aria-label="Book appointment with Dr. Jyoti Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Laxmi Goel" viewBox="0 750 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Laxmi Goel</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>1B, 213/214, NH-1, Block B, New Industrial Township, Faridabad, Haryana 121001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), ASPIRE infertility training</dd></div><div><dt>Experience</dt><dd>15+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Laxmi+Goel&amp;doctor_city=Faridabad" aria-label="Book appointment with Dr. Laxmi Goel">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -603,16 +883,24 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-fatehabad">Fatehabad</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Simrit Wadhwa" viewBox="200 750 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Simrit Wadhwa</h5>
 <p class="practice">Wadhwa Hospital / Hope IVF</p>
 <address>SCF 20–21, Model Town, Fatehabad, Haryana 125050</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD, DNB, Fellowship in IVF</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Simrit+Wadhwa&amp;doctor_city=Fatehabad" aria-label="Book appointment with Dr. Simrit Wadhwa">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>SW</span></div>
+<div class="card-content">
 <h5>Dr. Swaran Wadhwa</h5>
 <p class="practice">Wadhwa Hospital / Hope IVF</p>
 <address>SCF 20–21, Model Town, Fatehabad, Haryana 125050</address>
+<dl class="profile-details"><div><dt>Experience</dt><dd>30+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Swaran+Wadhwa&amp;doctor_city=Fatehabad" aria-label="Book appointment with Dr. Swaran Wadhwa">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -620,82 +908,134 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-gurugram">Gurugram</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Anju Devi Yadav" viewBox="400 750 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Anju Devi Yadav</h5>
 <p class="practice">Cloudnine Fertility, Sector 47</p>
 <address>Malibu Town, Sector 47, Gurugram, Haryana</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), Fellowship in Reproductive Medicine, Fellowship in Gynaecologic Endoscopy</dd></div><div><dt>Experience</dt><dd>17+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Anju+Devi+Yadav&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Anju Devi Yadav">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Divya Sardana" viewBox="600 750 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Divya Sardana</h5>
 <p class="practice">Cloudnine Fertility, Sector 14</p>
 <address>94/4, Mehrauli–Gurgaon Road, Anamika Enclave, Sector 14, Gurugram, Haryana 122001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD and DNB (Obstetrics &amp; Gynaecology), MRCOG Part 1</dd></div><div><dt>Experience</dt><dd>17 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Divya+Sardana&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Divya Sardana">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Gunjan Sabherwal" viewBox="0 0 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Gunjan Sabherwal</h5>
 <p class="practice">Cloudnine Fertility, Golf Course Road</p>
 <address>Plots 251–252, Golf Course Road, Sector 55, Gurugram, Haryana</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>25+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Gunjan+Sabherwal&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Gunjan Sabherwal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Kiran Arora" viewBox="200 0 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Kiran Arora</h5>
 <p class="practice">Artemis Hospitals</p>
 <address>Sector 51, Gurugram, Haryana 122001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), MRCOG, FRCOG</dd></div><div><dt>Experience</dt><dd>20+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Kiran+Arora&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Kiran Arora">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Nidhi Saluja" viewBox="400 0 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Nidhi Saluja</h5>
 <p class="practice">Indira IVF, Sector 14</p>
 <address>Second Floor, SCO 24, Commercial Market, Old Delhi Road, Sector 14, Gurugram, Haryana 122001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DNB (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>15+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Nidhi+Saluja&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Nidhi Saluja">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Parul Prakash" viewBox="600 0 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Parul Prakash</h5>
 <p class="practice">Artemis Hospitals</p>
 <address>Sector 51, Gurugram, Haryana 122001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD, FNB, FICMCH, FICOG</dd></div><div><dt>Experience</dt><dd>20 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Parul+Prakash&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Parul Prakash">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Prachi Benara" viewBox="0 250 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Prachi Benara</h5>
 <p class="practice">Birla Fertility &amp; IVF, Sector 14</p>
 <address>Fourth Floor, Plot 739/1, Parsvanath Arcadia, Mehrauli–Gurgaon Road, Sector 14, Gurugram, Haryana 122001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), DNB</dd></div><div><dt>Experience</dt><dd>16+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Prachi+Benara&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Prachi Benara">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Priya Varshney" viewBox="200 250 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Priya Varshney</h5>
 <p class="practice">Cloudnine Fertility, Sector 14</p>
 <address>94/4, Mehrauli–Gurgaon Road, Anamika Enclave, Sector 14, Gurugram, Haryana 122001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>17 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Priya+Varshney&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Priya Varshney">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Rachita Munjal" viewBox="400 250 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Rachita Munjal</h5>
 <p class="practice">Cloudnine Fertility, Sector 47</p>
 <address>Malibu Town, Sector 47, Gurugram, Haryana</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD, PGD-US, MRCOG, DAGE</dd></div><div><dt>Experience</dt><dd>15+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rachita+Munjal&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Rachita Munjal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Rashmika Gandhi" viewBox="600 250 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Rashmika Gandhi</h5>
 <p class="practice">Birla Fertility &amp; IVF, Sector 14</p>
 <address>Fourth Floor, Plot 739/1, Parsvanath Arcadia, Mehrauli–Gurgaon Road, Sector 14, Gurugram, Haryana 122001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS and DNB (Obstetrics &amp; Gynaecology), Fellowship in Reproductive Medicine</dd></div><div><dt>Experience</dt><dd>10 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rashmika+Gandhi&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Rashmika Gandhi">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Shalu Gupta" viewBox="0 500 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Shalu Gupta</h5>
 <p class="practice">Cloudnine Fertility, Sector 47</p>
 <address>Malibu Town, Sector 47, Gurugram, Haryana</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS and DNB (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>23 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Shalu+Gupta&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Shalu Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>SG</span></div>
+<div class="card-content">
 <h5>Dr. Shivika Gupta</h5>
 <p class="practice">Birla Fertility &amp; IVF, Sector 51</p>
 <address>Block J, Mayfield Garden, Sector 51, Gurugram, Haryana 122019</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>12+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Shivika+Gupta&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Shivika Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Witty Raina" viewBox="200 500 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Witty Raina</h5>
 <p class="practice">Cloudnine Fertility, Sector 47</p>
 <address>Malibu Town, Sector 47, Gurugram, Haryana</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), MRCOG</dd></div><div><dt>Experience</dt><dd>32 years overall</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Witty+Raina&amp;doctor_city=Gurugram" aria-label="Book appointment with Dr. Witty Raina">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -703,28 +1043,44 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-hisar">Hisar</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Jeevika Gupta" viewBox="400 500 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Jeevika Gupta</h5>
 <p class="practice">Nova IVF Fertility</p>
 <address>120, Het Ram Park, opposite Jat College, Hisar, Haryana 125001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), Fellowship in Reproductive Medicine</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Jeevika+Gupta&amp;doctor_city=Hisar" aria-label="Book appointment with Dr. Jeevika Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Manju Khurana" viewBox="600 500 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Manju Khurana</h5>
 <p class="practice">Nova IVF Fertility / Gobind Fertility &amp; IVF</p>
 <address>120, Het Ram Park, opposite Jat College, Hisar, Haryana 125001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>25+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Manju+Khurana&amp;doctor_city=Hisar" aria-label="Book appointment with Dr. Manju Khurana">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Preeti Moond" viewBox="0 750 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Preeti Moond</h5>
 <p class="practice">Nova IVF Fertility</p>
 <address>120, Het Ram Park, opposite Jat College, Hisar, Haryana 125001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, DNB, Fellowship in Reproductive Medicine</dd></div><div><dt>Experience</dt><dd>8 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Preeti+Moond&amp;doctor_city=Hisar" aria-label="Book appointment with Dr. Preeti Moond">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Rakshita Malik" viewBox="200 750 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Rakshita Malik</h5>
 <p class="practice">Indira IVF</p>
 <address>Third Floor, SJ Tower, Tosham Road, Sector 13, Hisar, Haryana 125005</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS</dd></div><div><dt>Experience</dt><dd>6+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Rakshita+Malik&amp;doctor_city=Hisar" aria-label="Book appointment with Dr. Rakshita Malik">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -732,10 +1088,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-karnal">Karnal</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Jyoti Gupta" viewBox="600 500 200 250"><image href="ivf-doctor-photos/portraits-3.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Jyoti Gupta</h5>
 <p class="practice">Amrit IVF, Amritdhara My Hospital</p>
 <address>ITI Chowk, Karnal, Haryana 132001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO</dd></div><div><dt>Experience</dt><dd>40 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Jyoti+Gupta&amp;doctor_city=Karnal" aria-label="Book appointment with Dr. Jyoti Gupta">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -743,10 +1103,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-panchkula">Panchkula</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Pallavi Pasricha" viewBox="400 750 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Pallavi Pasricha</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>Sector 5, Mansa Devi Complex, Swastik Vihar, Panchkula, Haryana 134109</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DNB (Obstetrics &amp; Gynaecology), FNB (Reproductive Medicine)</dd></div><div><dt>Experience</dt><dd>20 years overall</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Pallavi+Pasricha&amp;doctor_city=Panchkula" aria-label="Book appointment with Dr. Pallavi Pasricha">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -754,10 +1118,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-rewari">Rewari</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>AY</span></div>
+<div class="card-content">
 <h5>Dr. Anshu Yadav</h5>
 <p class="practice">Jijivisha IVF</p>
 <address>Rajesh Pilot Chowk, Garhi Bolni Road, Bhakti Nagar, Rewari, Haryana 123401</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), DM (Reproductive Medicine)</dd></div><div><dt>Experience</dt><dd>12 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Anshu+Yadav&amp;doctor_city=Rewari" aria-label="Book appointment with Dr. Anshu Yadav">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -765,10 +1133,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-rohtak">Rohtak</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>IN</span></div>
+<div class="card-content">
 <h5>Dr. Isha Nandal</h5>
 <p class="practice">Yellow Fertility &amp; IVF</p>
 <address>Second Floor, Nandal Tower, Delhi Bypass Road, Rohtak, Haryana 124001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>8 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Isha+Nandal&amp;doctor_city=Rohtak" aria-label="Book appointment with Dr. Isha Nandal">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -776,10 +1148,13 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-sirsa">Sirsa</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>NG</span></div>
+<div class="card-content">
 <h5>Dr. Neha Gupta</h5>
 <p class="practice">Conceive IVF &amp; Fertility Centre</p>
 <address>Dabwali Road, opposite Town Park, Sirsa, Haryana</address>
 <a class="button" href="appointment.html?doctor=Dr.+Neha+Gupta&amp;doctor_city=Sirsa" aria-label="Book appointment with Dr. Neha Gupta">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -787,10 +1162,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-sonipat">Sonipat</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Sakshi Bansal" viewBox="600 750 200 250"><image href="ivf-doctor-photos/portraits-4.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Sakshi Bansal</h5>
 <p class="practice">Bansal IVF</p>
 <address>Sector 14 Main Market, Sonipat, Haryana 131001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>DNB (Obstetrics &amp; Gynaecology), Fellowship in Advanced Fertility and Endoscopy</dd></div><div><dt>Experience</dt><dd>15+ years in infertility care and IVF</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sakshi+Bansal&amp;doctor_city=Sonipat" aria-label="Book appointment with Dr. Sakshi Bansal">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -798,10 +1177,13 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-haryana-yamunanagar">Yamunanagar</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Shikha" viewBox="0 0 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Shikha</h5>
 <p class="practice">Indira IVF</p>
 <address>First Floor, Midpoint Building, Pyara Chowk, near Jain Pathology Lab, Yamunanagar, Haryana</address>
 <a class="button" href="appointment.html?doctor=Dr.+Shikha&amp;doctor_city=Yamunanagar" aria-label="Book appointment with Dr. Shikha">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -812,10 +1194,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-himachal-pradesh-hamirpur">Hamirpur</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>AS</span></div>
+<div class="card-content">
 <h5>Dr. Anindita Singh Thakur</h5>
 <p class="practice">Sai Hospital and IVF Center</p>
 <address>Dugha, Shimla Road, Hamirpur, Himachal Pradesh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, advanced training in infertility and IUI</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Anindita+Singh+Thakur&amp;doctor_city=Hamirpur" aria-label="Book appointment with Dr. Anindita Singh Thakur">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -823,10 +1209,13 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-himachal-pradesh-kangra">Kangra</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>PM</span></div>
+<div class="card-content">
 <h5>Dr. Pragya Mishra</h5>
 <p class="practice">Indira IVF</p>
 <address>Third Floor, SS Towers, Birta, near Kangra Bus Stand, Kangra, Himachal Pradesh 176001</address>
 <a class="button" href="appointment.html?doctor=Dr.+Pragya+Mishra&amp;doctor_city=Kangra" aria-label="Book appointment with Dr. Pragya Mishra">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -834,10 +1223,14 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-himachal-pradesh-mandi">Mandi</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Bandna Jaggi Chandel" viewBox="200 0 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Bandna Jaggi Chandel</h5>
 <p class="practice">Aastha Multispeciality Hospital</p>
 <address>NH-21, Village Chakkar, P.O. Gutkar, Tehsil Balh, Mandi, Himachal Pradesh 175021</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD, Fellowship in Reproductive Medicine</dd></div><div><dt>Experience</dt><dd>18+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Bandna+Jaggi+Chandel&amp;doctor_city=Mandi" aria-label="Book appointment with Dr. Bandna Jaggi Chandel">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -845,16 +1238,24 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-himachal-pradesh-shimla">Shimla</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Ankana Sharma" viewBox="400 0 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Ankana Sharma</h5>
 <p class="practice">Indira IVF</p>
 <address>Block 3, SDA Complex, Kasumpti, Shimla, Himachal Pradesh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DNB (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>13+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Ankana+Sharma&amp;doctor_city=Shimla" aria-label="Book appointment with Dr. Ankana Sharma">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Yogita Dogra" viewBox="600 0 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Yogita Dogra</h5>
 <p class="practice">Arriva IVF Superspeciality Centre</p>
 <address>B-232, First Floor, Sector 3, New Shimla, Himachal Pradesh 171009</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD, DM, FICOG</dd></div><div><dt>Experience</dt><dd>15+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Yogita+Dogra&amp;doctor_city=Shimla" aria-label="Book appointment with Dr. Yogita Dogra">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -865,76 +1266,123 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-chandigarh-chandigarh">Chandigarh</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Anupam Gupta" viewBox="0 250 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Anupam Gupta</h5>
 <p class="practice">Jindal IVF &amp; Sant Memorial Nursing Home</p>
 <address>3050, Sector 20D, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DNB</dd></div><div><dt>Experience</dt><dd>15+ years managing infertility</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Anupam+Gupta&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Anupam Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>IG</span></div>
+<div class="card-content">
 <h5>Dr. Itisha Gupta</h5>
 <p class="practice">Indira IVF</p>
 <address>SCO 156–159, Madhya Marg, Sector 9C, Chandigarh 160009</address>
 <a class="button" href="appointment.html?doctor=Dr.+Itisha+Gupta&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Itisha Gupta">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Kanchi Khurana" viewBox="200 250 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Kanchi Khurana</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>Plot 48, Industrial Area Phase II, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS</dd></div><div><dt>Experience</dt><dd>17 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Kanchi+Khurana&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Kanchi Khurana">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>KB</span></div>
+<div class="card-content">
 <h5>Dr. Kiran Bhadoo</h5>
 <p class="practice">Apollo Fertility</p>
 <address>SCO 809–810, Sector 22A, opposite Parade Ground, Chandigarh 160022</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>15+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Kiran+Bhadoo&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Kiran Bhadoo">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Peri Parkhiya" viewBox="400 250 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Peri Parkhiya</h5>
 <p class="practice">Nova IVF Fertility</p>
 <address>SCO 193–195, Sector 34A, Chandigarh 160022</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Peri+Parkhiya&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Peri Parkhiya">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Reema Sircar" viewBox="600 250 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Reema Sircar</h5>
 <p class="practice">Indira IVF</p>
 <address>SCO 156–159, Madhya Marg, Sector 9C, Chandigarh 160009</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>18+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Reema+Sircar&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Reema Sircar">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Shanujeet Kaur" viewBox="0 500 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Shanujeet Kaur</h5>
 <p class="practice">Cloudnine Fertility</p>
 <address>Plot 48, Industrial Area Phase II, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>30 years overall</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Shanujeet+Kaur&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Shanujeet Kaur">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>SJ</span></div>
+<div class="card-content">
 <h5>Dr. Sheetal Jindal</h5>
 <p class="practice">Jindal IVF &amp; Sant Memorial Nursing Home</p>
 <address>3050, Sector 20D, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>15+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Sheetal+Jindal&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Sheetal Jindal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait profile-placeholder" aria-hidden="true"><span>SA</span></div>
+<div class="card-content">
 <h5>Dr. Shilpa Agrawal</h5>
 <p class="practice">Apollo Fertility</p>
 <address>SCO 809–810, Sector 22A, opposite Parade Ground, Chandigarh 160022</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), Fellowship in Reproductive Medicine</dd></div><div><dt>Experience</dt><dd>9+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Shilpa+Agrawal&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Shilpa Agrawal">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Surabhi Tomar Sharma" viewBox="200 500 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Surabhi Tomar Sharma</h5>
 <p class="practice">Evaa Fertility &amp; Gynaecology Centre</p>
 <address>SCO 908, NAC Manimajra, near Housing Board traffic lights, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS</dd></div><div><dt>Experience</dt><dd>22 years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Surabhi+Tomar+Sharma&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Surabhi Tomar Sharma">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Swati Verma" viewBox="400 500 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Swati Verma</h5>
 <p class="practice">Jindal IVF &amp; Sant Memorial Nursing Home</p>
 <address>3050, Sector 20D, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, DGO, training in Assisted Reproductive Technology</dd></div><div><dt>Experience</dt><dd>12+ years as a senior consultant at Jindal IVF</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Swati+Verma&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Swati Verma">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Umesh N. Jindal" viewBox="600 500 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Umesh N. Jindal</h5>
 <p class="practice">Jindal IVF &amp; Sant Memorial Nursing Home</p>
 <address>3050, Sector 20D, Chandigarh</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology)</dd></div><div><dt>Experience</dt><dd>35+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Umesh+N.+Jindal&amp;doctor_city=Chandigarh" aria-label="Book appointment with Dr. Umesh N. Jindal">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
@@ -945,16 +1393,24 @@ nav{display:block;text-align:center}
 <h4 id="ivf-doctors-jammu-and-kashmir-jammu">Jammu</h4>
 <div class="cards centre-cards">
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Isha Sunil" viewBox="0 750 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Isha Sunil</h5>
 <p class="practice">Indira IVF</p>
 <address>Fourth floor, Jammu’s Jewel, Jewel Chowk, Jammu, Jammu and Kashmir 180001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MD (Obstetrics &amp; Gynaecology), Fellowship in Minimal Access Surgery</dd></div><div><dt>Experience</dt><dd>11+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Isha+Sunil&amp;doctor_city=Jammu" aria-label="Book appointment with Dr. Isha Sunil">Book Appointment</a>
+</div>
 </article>
 <article class="card centre-card specialist-card">
+<div class="profile-portrait"><svg class="atlas-portrait" role="img" aria-label="Dr. Manisha Bhagat" viewBox="200 750 200 250"><image href="ivf-doctor-photos/portraits-5.webp" width="800" height="1000"></image></svg></div>
+<div class="card-content">
 <h5>Dr. Manisha Bhagat</h5>
 <p class="practice">Indira IVF</p>
 <address>Fourth floor, Jammu’s Jewel, Jewel Chowk, Jammu, Jammu and Kashmir 180001</address>
+<dl class="profile-details"><div><dt>Qualifications</dt><dd>MBBS, MS (Obstetrics &amp; Gynaecology), FNB (Reproductive Medicine)</dd></div><div><dt>Experience</dt><dd>22+ years</dd></div></dl>
 <a class="button" href="appointment.html?doctor=Dr.+Manisha+Bhagat&amp;doctor_city=Jammu" aria-label="Book appointment with Dr. Manisha Bhagat">Book Appointment</a>
+</div>
 </article>
 </div>
 </section>
