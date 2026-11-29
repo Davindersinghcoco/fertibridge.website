@@ -50,5 +50,6 @@ for(const a of found){const card=make('article','card');card.append(make('span',
 for(const el of [search,city,specialty])el.addEventListener(el===search?'input':'change',render);
 try{const {data,error}=await sb.from('fertibridge_public_doctors').select('doctor_name,specialty,qualifications,experience_years,clinic_name,city,state,clinic_address,website,instagram,professional_bio,services').order('published_at',{ascending:false}).limit(300);if(error)throw error;profiles=data||[];populate(city,profiles.map(x=>x.city));populate(specialty,profiles.map(x=>x.specialty));render()}catch(e){console.error('FertiBridge profiles could not load',e);status.textContent='Profiles are temporarily unavailable. Please try again later.';status.className='error'}
 </script>
+<script src="doctor-name-sort.js" data-cards="article.card" data-heading="h2" data-dynamic="#cards"></script>
 </body>
 </html>
